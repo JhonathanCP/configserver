@@ -1,0 +1,17 @@
+application:
+  jwt:
+    key: 78c9b7739c45e00001e4c3d7085910d8440588decb2adc603d9d7c50eecd957b
+    expiration: 700000
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+    fetch-registry: true
+    register-with-eureka: true
+  instance:
+    prefer-ip-address: false
+
+web:
+  baseurl:
+    customerservice: http://localhost:8081
